@@ -76,3 +76,35 @@ test('validates multiple fields independently', () => {
 
   assert.equal(validateFieldLengths(fields, limits), false);
 });
+
+test('rejects numeric field values', () => {
+  for (const value of [0, 123, -1, 1.5]) {
+    assert.equal(
+      validateFieldLengths({ name: value }, { name: 100 }),
+      false
+    );
+  }
+});
+
+test('rejects boolean field values', () => {
+  for (const value of [true, false]) {
+    assert.equal(
+      validateFieldLengths({ name: value }, { name: 100 }),
+      false
+    );
+  }
+});
+
+test('allows explicit null values for optional fields', () => {
+  assert.equal(
+    validateFieldLengths({ message: null }, { message: 5000 }),
+    true
+  );
+});
+
+test('allows explicit undefined values for optional fields', () => {
+  assert.equal(
+    validateFieldLengths({ message: undefined }, { message: 5000 }),
+    true
+  );
+});

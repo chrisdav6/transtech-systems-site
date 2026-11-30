@@ -964,6 +964,25 @@ app.post('/products/repairRequest', formRateLimiter, formHoneypot, async functio
     serviceMessage,
   } = req.body;
 
+  // Reject oversized or unexpected text-field values before sanitization.
+  if (!validateFieldLengths(req.body, {
+    name: 100,
+    company: 150,
+    address: 250,
+    city: 100,
+    state: 100,
+    zip: 20,
+    country: 100,
+    phone: 30,
+    email: 254,
+    repairSerial: 500,
+    repairQty: 5,
+    serviceMessage: 5000,
+  })) {
+    req.flash('error', 'One or more fields exceed the allowed length or contain invalid data.');
+    return res.redirect('/products/repairRequest');
+  }
+
   //Sanitize incoming data
   name = sanitizeFormField(req, name);
   company = sanitizeFormField(req, company);
@@ -1149,6 +1168,21 @@ app.post('/products/productRegistration', formRateLimiter, formHoneypot, async f
     businessAddress,
   } = req.body;
 
+  // Reject oversized or unexpected text-field values before sanitization.
+  if (!validateFieldLengths(req.body, {
+    name: 100,
+    company: 150,
+    state: 100,
+    country: 100,
+    phone: 30,
+    email: 254,
+    date: 10,
+    serial: 100,
+  })) {
+    req.flash('error', 'One or more fields exceed the allowed length or contain invalid data.');
+    return res.redirect('/products/productRegistration');
+  }
+
   if (businessAddress) {
     req.flash('error', 'Invalid form submission.');
     return res.redirect('/products/productRegistration');
@@ -1295,6 +1329,21 @@ app.post('/products/requestIntegration', formRateLimiter, formHoneypot, async fu
     message,
     businessAddress,
   } = req.body;
+
+  // Reject oversized or unexpected text-field values before sanitization.
+  if (!validateFieldLengths(req.body, {
+    name: 100,
+    company: 150,
+    state: 100,
+    country: 100,
+    phone: 30,
+    email: 254,
+    reach: 100,
+    message: 5000,
+  })) {
+    req.flash('error', 'One or more fields exceed the allowed length or contain invalid data.');
+    return res.redirect('/products/requestIntegration');
+  }
 
   if (businessAddress) {
     req.flash('error', 'Invalid form submission.');
