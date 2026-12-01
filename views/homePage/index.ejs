@@ -109,6 +109,20 @@
       <h1 class='text-light'>Instruments Manufacturing Since 1994</h1>
       <p>Innovator of Electromagnetic Impedance Technology</p>
 
+      <div class="hero-cta">
+        <a href="/products/salesRequest"
+          class="hero-btn hero-btn-primary"
+          id="homepageQuoteBtn">
+          Request a Quote
+        </a>
+
+        <a href="/products"
+          class="hero-btn hero-btn-secondary"
+          id="homepageProductsBtn">
+          Explore Our Products
+        </a>
+      </div>
+
       <!-- Holiday Message -->
       <!-- <div class="holiday">
         <div class="d-inline-flex align-items-center">
@@ -937,6 +951,39 @@
   <script src="<%= assetUrl('/js/lightbox.min.js') %>"></script>
   <script src="<%= assetUrl('/js/smooth-scroll.min.js') %>"></script>
   <script src="<%= assetUrl('/js/scripts.js') %>"></script>
+
+  <!-- Homepage CTA analytics -->
+  <script>
+    (function () {
+      function trackCTA(buttonId, eventName, destination) {
+        const button = document.getElementById(buttonId);
+
+        if (!button) return;
+
+        button.addEventListener('click', function () {
+          if (typeof gtag !== 'function') return;
+
+          gtag('event', eventName, {
+            cta_location: 'homepage_hero',
+            destination: destination,
+            transport_type: 'beacon'
+          });
+        });
+      }
+
+      trackCTA(
+        'homepageQuoteBtn',
+        'homepage_quote_click',
+        '/products/salesRequest'
+      );
+
+      trackCTA(
+        'homepageProductsBtn',
+        'homepage_products_click',
+        '/products'
+      );
+    })();
+  </script>
 
   <!-- Opaque navbar on scroll-->
   <script>

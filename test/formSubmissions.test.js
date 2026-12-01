@@ -13,6 +13,8 @@ test('Sales Request rejects submissions without reCAPTCHA', async () => {
   process.env.SESSION_SECRET = 'temporary-form-test-secret';
   process.env.SESSION_STORE_PATH = directory;
 
+  // Load a fresh application with this test's session store.
+  delete require.cache[require.resolve('../app')];
   const app = require('../app');
   const server = app.listen(0, '127.0.0.1');
 
@@ -74,6 +76,8 @@ test('Repair Request rejects submissions without reCAPTCHA', async () => {
   process.env.SESSION_SECRET = 'temporary-repair-test-secret';
   process.env.SESSION_STORE_PATH = directory;
 
+  // Load a fresh application with this test's session store.
+  delete require.cache[require.resolve('../app')];
   const app = require('../app');
   const server = app.listen(0, '127.0.0.1');
 
@@ -140,6 +144,8 @@ test('Sales Request handles missing fields without crashing', async () => {
   process.env.SESSION_SECRET = 'temporary-sales-missing-test-secret';
   process.env.SESSION_STORE_PATH = directory;
 
+  // Load a fresh application with this test's session store.
+  delete require.cache[require.resolve('../app')];
   const app = require('../app');
   const server = app.listen(0, '127.0.0.1');
 
@@ -194,6 +200,8 @@ test('Repair Request handles missing fields without crashing', async () => {
   process.env.SESSION_SECRET = 'temporary-repair-missing-test-secret';
   process.env.SESSION_STORE_PATH = directory;
 
+  // Load a fresh application with this test's session store.
+  delete require.cache[require.resolve('../app')];
   const app = require('../app');
   const server = app.listen(0, '127.0.0.1');
 
