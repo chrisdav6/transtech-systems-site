@@ -1,13 +1,12 @@
 // Asynchronously load the Google Maps JavaScript API
-var script = document.createElement('script');
-script.src =
-  `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(window.googleMapsApiKey)}&loading=async&callback=initMap`;
+var script = document.createElement("script");
+script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(window.googleMapsApiKey)}&loading=async&callback=initMap`;
 script.async = true;
 document.body.appendChild(script);
 
 async function initMap() {
   const { AdvancedMarkerElement, PinElement } =
-    await google.maps.importLibrary('marker');
+    await google.maps.importLibrary("marker");
 
   var map;
 
@@ -17,53 +16,53 @@ async function initMap() {
       lng: -94.5,
     },
     zoom: 4.3,
-    mapId: '82d73db768f1e83e40076e35',
-    mapTypeId: 'roadmap',
+    mapId: "82d73db768f1e83e40076e35",
+    mapTypeId: "roadmap",
     scrollwheel: false,
   };
 
   // Display a map on the page
   (function () {
-    map = new google.maps.Map(document.getElementById('map'), mapOptions);
+    map = new google.maps.Map(document.getElementById("map"), mapOptions);
   })();
 
   // Map Marker Locations
   var markers = [
     //['CAPA, Pinehurst, NC', 35.189523, -79.462592],
-    ['MAPA, Bangor, ME', 44.831204, -68.781424],
+    ["MAPA, Bangor, ME", 44.831204, -68.781424],
     // ['NACE 2026, Arlington, TX', 32.72627, -96.110463],
     // ['RPUG 2026, Pittsburgh, PA', 40.433366, -79.995863],
     // ['CalAPA Fall, Sacramento, CA', 38.613259, -121.471408],
     // ['CalAPA Spring, Pomona, CA', 34.053067, -117.749428],
     // ['Tacera, College Station, TX', 30.623946, -96.319299],
-    ['CalCima, La Quinta, CA', 33.665287, -116.256440],
+    ["CalCima, La Quinta, CA", 33.665287, -116.25644],
     // ['Intermat ASEAN, Bangkok, Thailand', 13.588022, 100.580894],
     // ['AASHTO Annual Meeting, Philadelphia, PA', 39.95585, -75.164579],
     // ['NCAUPG, Indianapolis , IN', 39.778201, -86.157126],
     // ['SEAUPG, Oklahoma City, OK', 35.441408, -97.540307],
     // ['BATT Lab Open House, Richmond, KY', 37.738889, -84.291252],
     // ['IAPAs 2nd Annual Golf Outing, Morris, IL', 41.378384, -88.427807],
-    ['APAI, Muncie, IN', 40.206962, -85.393312],
+    ["APAI, Muncie, IN", 40.206962, -85.393312],
     // ['APAI Summer, South Bend, IN', 41.674956, -86.255116],
-    ['TRB, Washington D.C.', 38.911744, -77.018697],
-    ['PAPA, Hershey, PA', 40.284559, -75.947767],
-    ['MAPA, Columbia, MO', 38.948857, -92.334012],
+    ["TRB, Washington D.C.", 38.911744, -77.018697],
+    ["PAPA, Hershey, PA", 40.284559, -75.947767],
+    ["MAPA, Columbia, MO", 38.948857, -92.334012],
     // ['RMACES, Denver, CO', 39.771474, -104.806882],
     // ['APAM, Mt. Pleasant, MI', 43.596119, -84.773506],
     // ['Utah Asphalt Conference, Sandy, UT', 40.566145, -111.841571],
     // ['IAPA Annual Conference, Springfield, IL', 39.786973, -89.652644],
-    ['World of Asphalt, New Orleans, LA', 29.942845, -90.409834],
-    ['NCAT Test Track Conference, Auburn, AL', 32.620384, -85.473941],
-    ['Ohio Asphalt Expo, Columbus, OH', 40.172691, -82.995966],
+    ["World of Asphalt, New Orleans, LA", 29.942845, -90.409834],
+    ["NCAT Test Track Conference, Auburn, AL", 32.620384, -85.473941],
+    ["Ohio Asphalt Expo, Columbus, OH", 40.172691, -82.995966],
     // ['Ohio Asphalt Paving Conference, Columbus, OH', 40.139683, -82.976837],
-    ['TXAPA, San Antonio, TX', 29.462161, -98.223925],
+    ["TXAPA, San Antonio, TX", 29.462161, -98.223925],
     // ['SWACES, Albuquerque, NM', 35.115518, -106.593363],
     // ['Highways USA Conference, Dallas, TX', 32.798137, -96.806722],
     // ['RMAUPG 30th Annual Conference, Reno, NV', 39.545669, -119.806902],
     // ['TXAPA Quarterly Membership Meeting, Buda, TX', 30.068213, -97.830459],
     // ['APAI Golf Outing, Angola, IN', 41.630486, -85.01596],
-    ['NAPA Midyear Meeting, Santa Ana, NM', 35.352682, -107.292403],
-    ['AASHTO - Materials and Pavement, Omaha, NE', 41.270187, -96.008844],
+    ["NAPA Midyear Meeting, Santa Ana, NM", 35.352682, -107.292403],
+    ["AASHTO - Materials and Pavement, Omaha, NE", 41.270187, -96.008844],
     // ['ISIC North American Conference, Louisville, KY', 38.205992, -85.634459],
     // [
     //   'International Symposium Towards Holistic Roads and Beyond, Bangkok, Thailand',
@@ -71,23 +70,23 @@ async function initMap() {
     //   100.5808,
     // ],
     // ['NAPA Annual Meeting, Miami, FL', 25.768192, -80.195353],
-    ['Pave/X 2027, Savannah, GA', 32.069601, -81.09446],
+    ["Pave/X 2027, Savannah, GA", 32.069601, -81.09446],
     // ['Greater Iowa Asphalt Conference, Des Moines, IA', 41.590298, -93.625914],
-    ['PAIKY 2027 Winter Training, Louisville, KY', 38.203105, -84.631109],
+    ["PAIKY 2027 Winter Training, Louisville, KY", 38.203105, -84.631109],
     // ['National Pavement Expo, Tampa, FL', 27.940479, -82.455074],
-    ['TXAPA MAPS Conference, McAllen, TX', 26.231935, -98.238636],
-    ['TXAPA MAPS Conference, Lubbock, TX', 33.581536, -101.876482],
+    ["TXAPA MAPS Conference, McAllen, TX", 26.231935, -98.238636],
+    ["TXAPA MAPS Conference, Lubbock, TX", 33.581536, -101.876482],
     // ['TML Annual Conference, Fort Worth, TX', 32.736147, -97.327084],
     // ['NEAUPG, Nashua, NH', 42.749936, -71.474044],
-    ['WAPA, Wisconsin Dells, WI', 43.625082, -89.775456],
-    ['Minnesota Asphalt Conference, Prior Lake, MN', 44.722574, -93.436505],
+    ["WAPA, Wisconsin Dells, WI", 43.625082, -89.775456],
+    // ['Minnesota Asphalt Conference, Prior Lake, MN', 44.722574, -93.436505],
     // ['Missouri S&T Asphalt Conference, Rolla, MO', 37.947304, -91.768538],
     // [
     //   '63rd Illinois Bituminous Paving Conference, Champaign, IL',
     //   40.109752,
     //   -88.260804,
     // ],
-    ['ConExpo, Las Vegas, Nevada', 36.161515, -115.161274],
+    ["ConExpo, Las Vegas, Nevada", 36.161515, -115.161274],
   ];
 
   // Info Window Content
@@ -108,12 +107,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/maine-logo.png">' +
-        '<span>MAPA</span><br>' +
-        '<hr>' +
-        'Bangor, ME<br>' +
-        'April 6-7, 2027<br>' +
+        "<span>MAPA</span><br>" +
+        "<hr>" +
+        "Bangor, ME<br>" +
+        "April 6-7, 2027<br>" +
         '<p><a class="link" href="https://maine-apa.org/paving-seminar" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // NACE
@@ -180,12 +179,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/calcimaLogo.png">' +
-        '<span>2027 CalCima Education Conference</span><br>' +
-        '<hr>' +
-        'La Quinta, CA<br>' +
-        'November 16-19, 2027<br>' +
+        "<span>2027 CalCima Education Conference</span><br>" +
+        "<hr>" +
+        "La Quinta, CA<br>" +
+        "November 16-19, 2027<br>" +
         '<p><a class="link" href="https://calcima.org/events/EventDetails.aspx?id=2085045&group=" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //Intermat ASEAN
@@ -264,12 +263,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/apai2025.png">' +
-        '<span>APAI Winter Conference</span><br>' +
-        '<hr>' +
-        'Muncie, IN<br>' +
-        'December 9-11, 2026<br>' +
+        "<span>APAI Winter Conference</span><br>" +
+        "<hr>" +
+        "Muncie, IN<br>" +
+        "December 9-11, 2026<br>" +
         '<p><a class="link" href="https://www.asphaltindiana.org/conference" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // APAI Joint Summer Meeting
@@ -289,35 +288,35 @@ async function initMap() {
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/trb-logo.png">' +
         '<span>TRB 106th Annual Meeting - <a class="link" href="https://events.jspargo.com/TRB27/Public/Eventmap.aspx?EventId=897&MapID=1192&MapItBooth=724&shExhList=1&shMode=E" target="_blank">Booth #724</a></span><br>' +
-        '<hr>' +
-        'Washington D.C.<br>' +
-        'January 10-14, 2027<br>' +
+        "<hr>" +
+        "Washington D.C.<br>" +
+        "January 10-14, 2027<br>" +
         '<p><a class="link" href="http://www.trb.org/AnnualMeeting/AnnualMeeting.aspx" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // PAPA
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/penn-asphalt-logo.png">' +
-        '<span>67th Annual PAPA Conference - Booth #18</span><br>' +
-        '<hr>' +
-        'Hershey, PA<br>' +
-        'January 18-20, 2027<br>' +
+        "<span>67th Annual PAPA Conference - Booth #18</span><br>" +
+        "<hr>" +
+        "Hershey, PA<br>" +
+        "January 18-20, 2027<br>" +
         '<p><a class="link" href="https://www.pa-asphalt.org/events/papa-events/papa-main-events/188-2027-67th-annual-papa-conference" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // MAPA (Missouri)
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/mapa-logo.png">' +
-        '<span>37th Annual MAPA Conference</span><br>' +
-        '<hr>' +
-        'Columbia, MO<br>' +
-        'January 4-6, 2027<br>' +
+        "<span>37th Annual MAPA Conference</span><br>" +
+        "<hr>" +
+        "Columbia, MO<br>" +
+        "January 4-6, 2027<br>" +
         '<p><a class="link" href="https://moasphalt.org/mapa-events/annual-conference" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // RMACES
@@ -373,35 +372,35 @@ async function initMap() {
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/woa-logo-2027.png">' +
         '<span>World of Asphalt 2027 - <a class="link" href="https://woaagg127.mapyourshow.com/8_0/floorplan/?hallID=A&selectedBooth=booth%7E1055&level=1" target="_blank">Booth #1055</a></span><br>' +
-        '<hr>' +
-        'New Orleans, LA<br>' +
-        'March 15-17, 2027<br>' +
+        "<hr>" +
+        "New Orleans, LA<br>" +
+        "March 15-17, 2027<br>" +
         '<p><a class="link" href="http://www.worldofasphalt.com" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // NCAT Test Track Conference
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/ncat-conference.png">' +
-        '<span>NCAT Test Track Conference - Booth #19</span><br>' +
-        '<hr>' +
-        'Auburn, AL<br>' +
-        'May 11-13, 2027<br>' +
+        "<span>NCAT Test Track Conference - Booth #19</span><br>" +
+        "<hr>" +
+        "Auburn, AL<br>" +
+        "May 11-13, 2027<br>" +
         '<p><a class="link" href="http://eng.auburn.edu/research/centers/ncat/testtrack/conference.html" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //Ohio Asphalt Expo
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/ohio-logo.png">' +
-        '<span>Ohio Asphalt Expo</span><br>' +
-        '<hr>' +
-        'Columbus, OH<br>' +
-        'March 2-3, 2027<br>' +
+        "<span>Ohio Asphalt Expo</span><br>" +
+        "<hr>" +
+        "Columbus, OH<br>" +
+        "March 2-3, 2027<br>" +
         '<p><a class="link" href="https://www.flexiblepavements.org/OhioAsphaltExpo" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //Ohio Asphalt Paving Conference
@@ -420,12 +419,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/txapa-logo.png">' +
-        '<span>TXAPAs 52nd Annual Meeting</span><br>' +
-        '<hr>' +
-        'San Antonio, TX<br>' +
-        'September 13-16, 2027<br>' +
+        "<span>TXAPAs 52nd Annual Meeting</span><br>" +
+        "<hr>" +
+        "San Antonio, TX<br>" +
+        "September 13-16, 2027<br>" +
         '<p><a class="link" href="https://texasasphalt.org/events/2027-txapa-annual-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //New Mexico SWACES
@@ -492,24 +491,24 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/napa-logo.png">' +
-        '<span>NAPA Midyear Meeting</span><br>' +
-        '<hr>' +
-        'Santa Ana, NM<br>' +
-        'July 18-21, 2027<br>' +
+        "<span>NAPA Midyear Meeting</span><br>" +
+        "<hr>" +
+        "Santa Ana, NM<br>" +
+        "July 18-21, 2027<br>" +
         '<p><a class="link" href="https://www.asphaltpavement.org/events/midyear" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // AASHTO Materials and Pavement
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/aashtoLogo.png">' +
-        '<span>2027 AASHTO - Materials and Pavement</span><br>' +
-        '<hr>' +
-        'Omaha, NE<br>' +
-        'August 9-13, 2027<br>' +
+        "<span>2027 AASHTO - Materials and Pavement</span><br>" +
+        "<hr>" +
+        "Omaha, NE<br>" +
+        "August 9-13, 2027<br>" +
         '<p><a class="link" href="https://transportation.org/materials" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // ISIC
@@ -552,12 +551,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/pavex.png">' +
-        '<span>Pave/X 2027 - Booth #1519</span><br>' +
-        '<hr>' +
-        'Savannah, GA<br>' +
-        'January 25-27, 2027<br>' +
+        "<span>Pave/X 2027 - Booth #1519</span><br>" +
+        "<hr>" +
+        "Savannah, GA<br>" +
+        "January 25-27, 2027<br>" +
         '<p><a class="link" href="https://www.pavexshow.com/" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //Greater Iowa Asphalt Conference
@@ -576,12 +575,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/paiky-logo.png">' +
-        '<span>PAIKY 2027 Winter Training School</span><br>' +
-        '<hr>' +
-        'Louisville, KY<br>' +
-        'March 3-5, 2027<br>' +
+        "<span>PAIKY 2027 Winter Training School</span><br>" +
+        "<hr>" +
+        "Louisville, KY<br>" +
+        "March 3-5, 2027<br>" +
         '<p><a class="link" href="https://www.paiky.org" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // Pavement Expo
@@ -600,24 +599,24 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/txapa-maps-logo.png">' +
-        '<span>TXAPA Maps Conference</span><br>' +
-        '<hr>' +
-        'McAllen, TX<br>' +
-        'march 31-April 1, 2027<br>' +
+        "<span>TXAPA Maps Conference</span><br>" +
+        "<hr>" +
+        "McAllen, TX<br>" +
+        "march 31-April 1, 2027<br>" +
         '<p><a class="link" href="https://texasasphalt.org/maps" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //TXAPA Maps - Lubbock
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/txapa-maps-logo.png">' +
-        '<span>TXAPA Maps Conference</span><br>' +
-        '<hr>' +
-        'Lubbock, TX<br>' +
-        'June 23-24, 2027<br>' +
+        "<span>TXAPA Maps Conference</span><br>" +
+        "<hr>" +
+        "Lubbock, TX<br>" +
+        "June 23-24, 2027<br>" +
         '<p><a class="link" href="https://texasasphalt.org/maps" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     //Texas Municipal League
@@ -648,25 +647,25 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/wisconsin-asphalt-logo.png">' +
-        '<span>WAPA 67th Annual Conference</span><br>' +
-        '<hr>' +
-        'Wisconsin Dells, WI<br>' +
-        'December 1-2, 2026<br>' +
+        "<span>WAPA 67th Annual Conference</span><br>" +
+        "<hr>" +
+        "Wisconsin Dells, WI<br>" +
+        "December 1-2, 2026<br>" +
         '<p><a class="link" href="https://www.wispave.org/wapas-67th-annual-conference-and-business-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
 
     // Minnesota Asphalt Conference
-    [
-      '<div class="map-text">' +
-        '<img class="d-block mb-3" width="100" src="../img/mn-logo.png">' +
-        '<span>2026 Minnesota Asphalt Conference</span><br>' +
-        '<hr>' +
-        'Prior Lake, MN<br>' +
-        'November 30-December 1, 2026<br>' +
-        '<p><a class="link" href="https://www.asphaltisbest.com/events/2026-annual-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
-    ],
+    // [
+    //   '<div class="map-text">' +
+    //     '<img class="d-block mb-3" width="100" src="../img/mn-logo.png">' +
+    //     "<span>2026 Minnesota Asphalt Conference</span><br>" +
+    //     "<hr>" +
+    //     "Prior Lake, MN<br>" +
+    //     "November 30-December 1, 2026<br>" +
+    //     '<p><a class="link" href="https://www.asphaltisbest.com/events/2026-annual-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
+    //     "</div>",
+    // ],
 
     // Missouri S&T Asphalt Conference
     // [
@@ -696,12 +695,12 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/conexpo-logo.png">' +
-        '<span>ConExpo</span><br>' +
-        '<hr>' +
-        'Las Vegas, NV<br>' +
-        'March 13-17, 2029<br>' +
+        "<span>ConExpo</span><br>" +
+        "<hr>" +
+        "Las Vegas, NV<br>" +
+        "March 13-17, 2029<br>" +
         '<p><a class="link" href="http://www.conexpoconagg.com" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        '</div>',
+        "</div>",
     ],
   ];
 
@@ -717,7 +716,7 @@ async function initMap() {
     const pin = new PinElement();
 
     // Prepare the pin for a staggered drop animation
-    pin.classList.add('tradeshow-marker-drop');
+    pin.classList.add("tradeshow-marker-drop");
     pin.style.animationDelay = `${i * 80}ms`;
 
     marker = new AdvancedMarkerElement({
@@ -732,7 +731,7 @@ async function initMap() {
 
     // Open the corresponding tradeshow information window
     marker.addEventListener(
-      'gmp-click',
+      "gmp-click",
       (function (marker, i) {
         return function () {
           infoWindow.setContent(infoWindowContent[i][0]);
@@ -747,7 +746,7 @@ async function initMap() {
 }
 
 // Add the tradeshow marker drop animation styles
-const tradeshowMarkerStyles = document.createElement('style');
+const tradeshowMarkerStyles = document.createElement("style");
 
 tradeshowMarkerStyles.textContent = `
   @keyframes tradeshowMarkerDrop {
