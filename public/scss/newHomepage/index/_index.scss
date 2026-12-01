@@ -712,3 +712,62 @@ footer {
   //   }
   // }
 }
+
+/* Homepage Hero Call-to-Action Buttons */
+#heroHome .hero-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+#heroHome .hero-btn {
+  display: inline-block;
+  min-width: 190px;
+  padding: 12px 22px;
+  border: 2px solid #ffde00;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+#heroHome .hero-btn-primary {
+  background: #ffde00;
+  color: #191919;
+}
+
+#heroHome .hero-btn-primary:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #191919;
+  text-decoration: none;
+}
+
+#heroHome .hero-btn-secondary {
+  background: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+#heroHome .hero-btn-secondary:hover {
+  background: #ffffff;
+  color: #191919;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 576px) {
+  #heroHome .hero-cta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #heroHome .hero-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
