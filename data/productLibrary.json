@@ -1,0 +1,513 @@
+[
+  {
+    "title": "TransTech’s Products Increase Road Safety",
+    "description": "Build Your Roads Safer & Better while saving money!",
+    "file": "/pdf/TransTechRoadSafety.pdf",
+    "products": [
+      "nwjm",
+      "swm"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI 300 Manual",
+    "description": "User manual for the PQI Model 300",
+    "file": "/pdf/PQI300Manual.pdf",
+    "products": [
+      "pqi301"
+    ],
+    "publicationDate": "2000-04-10"
+  },
+  {
+    "title": "PQI 301 Datalog Transfer Procedure",
+    "description": "DataLog procedure for the PQI Model 301",
+    "file": "/pdf/PQI301DataLogTransferProcedure.pdf",
+    "products": [
+      "pqi301"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI 301 Printer Instructions",
+    "description": "Printer user instructions for the PQI Model 301",
+    "file": "/pdf/PQI301printerinst.pdf",
+    "products": [
+      "pqi301"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI Test Block Calibration Procedure",
+    "description": "Test Block Calibration Procedure for the PQI Model 300 & 301",
+    "file": "/pdf/PQITestBlockProcedureRev1.pdf",
+    "products": [
+      "pqi301"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI Technical Brief",
+    "description": "TransTech Systems Pavement Quality Indicator Technical Application Brief and Theory of Operation",
+    "file": "/pdf/techBrief380.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2016-01"
+  },
+  {
+    "title": "Louisiana Transportation Research Evaluation",
+    "description": "Evaluation of Non-Destructive Density Determination for QA/QC Acceptance Testing",
+    "file": "/pdf/louisianaTrcEval.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2018-10"
+  },
+  {
+    "title": "Idaho State DOT Evaluation",
+    "description": "Review of Non-Nuclear Density Gauges as Possible Replacements for ITD’s Nuclear Density Gauges",
+    "file": "/pdf/idahoDotEval.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2015-01"
+  },
+  {
+    "title": "Ohio State DOT Evaluation",
+    "description": "Study to characterize the performance of new non-nuclear instruments for real-time determination of in-place pavement density",
+    "file": "/pdf/ohioReportNonNuclearGauges.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2005-08"
+  },
+  {
+    "title": "PQI for Quality Control Testing",
+    "description": "Study of the PQI for quality control testing by L. Adamson Graduate Engineer",
+    "file": "/pdf/LAdamsonPQIStudy.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "New Techniques Accredited by IRC",
+    "description": "New material techniques accredited by the Indian Roads Congress",
+    "file": "/pdf/ircTechniques.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "University of Arkansas PQI Testing",
+    "description": "Study of non-nuclear methods for HMA density measurements by the department of civil engineering",
+    "file": "/pdf/arkansasPQI.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2008-06"
+  },
+  {
+    "title": "Iowa State PQI Test",
+    "description": "Investigation of electromagnetic gauges for determining in-place HMA density",
+    "file": "/pdf/iowaPQITest.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2007-05"
+  },
+  {
+    "title": "North Carolina State DOT Evaluation",
+    "description": "Evaluation of different non-destructive devices used to test asphalt pavement density",
+    "file": "/pdf/ncDensityGaugeEvaluationDec05.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2005-12-14"
+  },
+  {
+    "title": "Equipment Profile - Electromagnetic Gauges",
+    "description": "Write up about the PQI by Ohmpa Asphalt Topics",
+    "file": "/pdf/ohmpaPQIArticle.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Ohio State DOT PQI Specification",
+    "description": "Specification of the PQI by Ohio State DOT",
+    "file": "/pdf/OhioDOTPqiSpec1055.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2014-04-18"
+  },
+  {
+    "title": "Core Comparison",
+    "description": "Assessment of data compared to cores processed according to AASHTO T-166",
+    "file": "/pdf/TN0302Rev3.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2004-03-24"
+  },
+  {
+    "title": "Kentucky Transportation PQI Testing",
+    "description": "Evaluation of non-nuclear gauges by Kentucky Transportation Center",
+    "file": "/pdf/kentuckyPQIReport.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "University of Florida PQI Report",
+    "description": "Investigator's summary performed on the PQI by the University of Florida",
+    "file": "/pdf/floridaReportPQI2003.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2003-01-15"
+  },
+  {
+    "title": "HMA Density and Temperature Measurement",
+    "description": "Explanation the TransTech Systems non-nuclear method of HMA density and temperature measurement",
+    "file": "/pdf/PQIBrief.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2003-01"
+  },
+  {
+    "title": "Study of HMA Temperature and Water Measurement",
+    "description": "Effects of water and temperature on hot mix asphalt density measurement using electromagnetic sensing",
+    "file": "/pdf/techBriefWaterTemp.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2003-01-15"
+  },
+  {
+    "title": "Evaluation of Non-Nuclear Gauges",
+    "description": "Evaluation of non-nuclear gauges to measure density of hot-mix asphalt pavements by The University of Utah",
+    "file": "/pdf/utahNonNuclearEval.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2002-07-18"
+  },
+  {
+    "title": "PQI Data Comparisons - Florida",
+    "description": "A chart compares correction factors applied to the PQI, Troxler PaveTracker and the Troxler 3450",
+    "file": "/pdf/PQIDataComparisonsFlorida.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Skanska PQI Evaluation",
+    "description": "Investigator's summary performed on the PQI by Skanska Asphalt and Concrete Technology",
+    "file": "/pdf/skanskaPQIReport.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2002-01-31"
+  },
+  {
+    "title": "PQI Comparisons",
+    "description": "Report by Jim Smith (QA-QC Manager of Rea Construction in Charlotte, NC)",
+    "file": "/pdf/PQIDataReaConstruction.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Nebraska PQI Evaluation",
+    "description": "Study comparing 45 core samples with the PQI showing excellent correlation",
+    "file": "/pdf/nebraskaPQIData.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI Versus Cores",
+    "description": "A PQI vs cores comparison study prepared by Diamond Materials in Wilmington, Delaware",
+    "file": "/pdf/PQIvsCores.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Non-Nuclear Gauge Comparison",
+    "description": "A summary of operational differences between nuclear and non-nuclear density measuring instruments",
+    "file": "/pdf/sullyMillerReport2000.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "2000-10"
+  },
+  {
+    "title": "Delaware DOT Density Gauge Evaluation",
+    "description": "Tests compared the PQI with two different Troxler models and cores from a 19mm overlay",
+    "file": "/pdf/DELDOTDensityEvaluation.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "PQI NCHRP Project 47",
+    "description": "Evaluation of the PQI in field tests at various locations and comparisons with cores and a nuclear gauge",
+    "file": "/pdf/nchrp47PQI.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "1999-03"
+  },
+  {
+    "title": "PQI Is An Instant Success",
+    "description": "Milestone contractors of Indianapolis compares the PQI with the nuclear gauge and cores",
+    "file": "/pdf/milestonePQI98.pdf",
+    "products": [
+      "pqi301",
+      "pqi380",
+      "pqi380go",
+      "pqi380Plus"
+    ],
+    "publicationDate": "1998-07"
+  },
+  {
+    "title": "SDG Application Brief",
+    "description": "Explains the process of measuring soil density using TransTech Systems non-nuclear soil density gauge",
+    "file": "/pdf/SDGApplicationBrief.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Phase II Final Report",
+    "description": "Development of a non-nuclear soil density gauge to eliminate the need for nuclear density gauges",
+    "file": "/pdf/DHSPhaseIISDG.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": "2008-10-31"
+  },
+  {
+    "title": "Evaluation of Non-Nuclear Soil Moisture and Density",
+    "description": "Study performed by the US Army Engineer Research and Development Center",
+    "file": "/pdf/ERDCTRBPaper12-3516SDG.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": "2012"
+  },
+  {
+    "title": "Device Comparison for Determining Field Soil Moisture Content",
+    "description": "Study performed by the US Army Engineer Research and Development Center",
+    "file": "/pdf/GetTRDoc.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": "2012-11"
+  },
+  {
+    "title": "SDG Study",
+    "description": "Non-destructive impedance spectroscopy measurement for soil characteristics",
+    "file": "/pdf/sdgpaper.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "A Rapid Field Soil Characterization System (RapSochs) for Construction Control",
+    "description": "A Rapid Field Soil Characterization System for Construction Control utilizing an instrumented cone penetrometer",
+    "file": "/pdf/rapsochs.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "SDG Soil Data Comparison Chart #1",
+    "description": "Water content and wet density comparison",
+    "file": "/pdf/SoilData1.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "SDG Soil Data Comparison Chart #2",
+    "description": "Water content and wet density comparison",
+    "file": "/pdf/SoilData2.pdf",
+    "products": [
+      "sdg200"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "SWM Guide Specs",
+    "description": "Guide Specifications for the SWM",
+    "file": "/pdf/SWMGuideSpecs.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": "2010-12-02"
+  },
+  {
+    "title": "SWM Maine Route 117 Test Summary",
+    "description": "Safety Edge equipment/processes improvements – FHWA evaluation in 2011",
+    "file": "/pdf/SafetyEdge2010Results.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "New York State DOT Engineering Instructions EI-10-012",
+    "description": "Announcment for the requirement of shoulder wedges for binder and top courses",
+    "file": "/pdf/nyso_swm.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": "2010-04-14"
+  },
+  {
+    "title": "Transportation Research Board 2005 Report on SWM",
+    "description": "Construction of a Safe Pavement Edge: Minimizing the Effects of Shoulder Dropoff",
+    "file": "/pdf/SWM2005TRB.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": "2005"
+  },
+  {
+    "title": "Safety Edge Catches On As Life-Saving Technique",
+    "description": "Federal Highway Administration article explaining the importance of the SWM",
+    "file": "/pdf/fhaSWM.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "Federal Highway Administrations Safety Edge Brochure",
+    "description": "You Can Reduce Pavement Edge Drop-off Hazards",
+    "file": "/pdf/FHWAsafetyedge.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": null
+  },
+  {
+    "title": "CalTrans Safety Edge Brochure",
+    "description": "Safety Edge brochure from the Innovation Team (I-Team) at the Caltrans Division of Research and Innovation",
+    "file": "/pdf/CalTransSWMBrochure.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": "2010-10"
+  },
+  {
+    "title": "Pavement Edge Treatment Study",
+    "description": "Conducted by The Washington State Department of Transportation",
+    "file": "/pdf/WSDOTSafetyEdge.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": "2013-01"
+  },
+  {
+    "title": "State of Delaware SWM Study",
+    "description": "Safety Edge Demonstration Project Seaford, Delaware",
+    "file": "/pdf/ACPAConferenceSafetyEdge.pdf",
+    "products": [
+      "swm"
+    ],
+    "publicationDate": null
+  }
+]

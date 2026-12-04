@@ -172,6 +172,7 @@ app.get("/sitemap.xml", (req, res) => {
     "/products/newsletter",
     "/products/privacy",
     "/products/tradeUp",
+    "/products/library",
     "/products/case-studies",
     ...caseStudiesForSitemap.map(
       (study) => "/products/case-studies/" + encodeURIComponent(study.slug),
@@ -226,6 +227,8 @@ app.use(expressSanitizer());
 
 //Case Study Data
 const caseStudies = require("./data/case-studies");
+//Product Library Data
+const productLibrary = require("./data/productLibrary.json");
 
 //------301 Redirects--------//
 
@@ -316,6 +319,16 @@ app.get("/products/payment", function (req, res) {
     title: "TransTech Systems Payment Page",
     metaTitle:
       "Leaders in Non-Nuclear asphalt and soil density gauge technology. Manufacturer of the Non-Nuclear PQI Asphalt Density Gauge, Revolutionizing the transportation industry providing advanced technological solutions.",
+  });
+});
+
+// Product Library listing page
+app.get("/products/library", (req, res) => {
+  res.render("products/library", {
+    title: "Product Library | TransTech Systems",
+    metaTitle:
+      "Explore the TransTech Systems product library featuring technical publications, research studies, DOT specifications, and reference materials for non-nuclear asphalt and soil density testing and road construction equipment.",
+    productLibrary: productLibrary,
   });
 });
 
