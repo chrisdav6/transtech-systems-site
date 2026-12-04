@@ -53,7 +53,7 @@ async function initMap() {
     // ['IAPA Annual Conference, Springfield, IL', 39.786973, -89.652644],
     ["World of Asphalt, New Orleans, LA", 29.942845, -90.409834],
     ["NCAT Test Track Conference, Auburn, AL", 32.620384, -85.473941],
-    ["Ohio Asphalt Expo, Columbus, OH", 40.172691, -82.995966],
+    // ["Ohio Asphalt Expo, Columbus, OH", 40.172691, -82.995966],
     // ['Ohio Asphalt Paving Conference, Columbus, OH', 40.139683, -82.976837],
     ["TXAPA, San Antonio, TX", 29.462161, -98.223925],
     // ['SWACES, Albuquerque, NM', 35.115518, -106.593363],
@@ -392,16 +392,16 @@ async function initMap() {
     ],
 
     //Ohio Asphalt Expo
-    [
-      '<div class="map-text">' +
-        '<img class="d-block mb-3" width="100" src="../img/ohio-logo.png">' +
-        "<span>Ohio Asphalt Expo</span><br>" +
-        "<hr>" +
-        "Columbus, OH<br>" +
-        "March 2-3, 2027<br>" +
-        '<p><a class="link" href="https://www.flexiblepavements.org/OhioAsphaltExpo" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        "</div>",
-    ],
+    // [
+    //   '<div class="map-text">' +
+    //     '<img class="d-block mb-3" width="100" src="../img/ohio-logo.png">' +
+    //     "<span>Ohio Asphalt Expo</span><br>" +
+    //     "<hr>" +
+    //     "Columbus, OH<br>" +
+    //     "March 2-3, 2027<br>" +
+    //     '<p><a class="link" href="https://www.flexiblepavements.org/OhioAsphaltExpo" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
+    //     "</div>",
+    // ],
 
     //Ohio Asphalt Paving Conference
     // [
