@@ -78,7 +78,7 @@ async function initMap() {
     ["TXAPA MAPS Conference, Lubbock, TX", 33.581536, -101.876482],
     // ['TML Annual Conference, Fort Worth, TX', 32.736147, -97.327084],
     // ['NEAUPG, Nashua, NH', 42.749936, -71.474044],
-    ["WAPA, Wisconsin Dells, WI", 43.625082, -89.775456],
+    // ["WAPA, Wisconsin Dells, WI", 43.625082, -89.775456],
     // ['Minnesota Asphalt Conference, Prior Lake, MN', 44.722574, -93.436505],
     // ['Missouri S&T Asphalt Conference, Rolla, MO', 37.947304, -91.768538],
     // [
@@ -644,16 +644,16 @@ async function initMap() {
     // ],
 
     // WAPA
-    [
-      '<div class="map-text">' +
-        '<img class="d-block mb-3" width="100" src="../img/wisconsin-asphalt-logo.png">' +
-        "<span>WAPA 67th Annual Conference</span><br>" +
-        "<hr>" +
-        "Wisconsin Dells, WI<br>" +
-        "December 1-2, 2026<br>" +
-        '<p><a class="link" href="https://www.wispave.org/wapas-67th-annual-conference-and-business-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
-        "</div>",
-    ],
+    // [
+    //   '<div class="map-text">' +
+    //     '<img class="d-block mb-3" width="100" src="../img/wisconsin-asphalt-logo.png">' +
+    //     "<span>WAPA 67th Annual Conference</span><br>" +
+    //     "<hr>" +
+    //     "Wisconsin Dells, WI<br>" +
+    //     "December 1-2, 2026<br>" +
+    //     '<p><a class="link" href="https://www.wispave.org/wapas-67th-annual-conference-and-business-meeting" target="_blank"><i class="fab fa-chrome"></i> Visit Website</a></p>' +
+    //     "</div>",
+    // ],
 
     // Minnesota Asphalt Conference
     // [
