@@ -6,6 +6,9 @@
   "scripts": {
     "start": "node app.js",
     "build": "gulp",
+    "build:css": "gulp sass",
+    "build:vendor": "gulp css js",
+    "build:images": "gulp images",
     "test": "node --test"
   },
   "keywords": [
