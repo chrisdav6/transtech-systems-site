@@ -1,44 +1,53 @@
 $(function () {
   //Hide and show payment button
   //Hide reachInfoGroup textbox until radio button is checked
-  $('.paymentAccept').hide();
+  $(".paymentAccept").hide();
 
   const paymentChecked = $('input[name="payment"]:checked');
 
-  $('input[name="payment"]').on('change', function () {
-    if ($(this).is(':checked')) {
-      $('.paymentAccept').slideDown();
-      console.log('Checked');
+  $('input[name="payment"]').on("change", function () {
+    if ($(this).is(":checked")) {
+      $(".paymentAccept").slideDown();
+      console.log("Checked");
     } else {
-      $('.paymentAccept').slideUp();
-      console.log('Not Checked');
+      $(".paymentAccept").slideUp();
+      console.log("Not Checked");
     }
   });
 
-  //Holiday Banner
-  $('.holiday').delay(1000).fadeIn(400).delay(10000).fadeOut(400);
+  // Holiday Banner
+  const $holiday = $(".holiday");
+
+  $holiday
+    .css("opacity", 0)
+    .delay(1000)
+    .animate({ opacity: 1 }, 400)
+    .delay(15000)
+    .animate({ opacity: 0 }, 1000, function () {
+      $(this).css("visibility", "hidden");
+    });
 
   //New Homepage Image Slideshow
   setTimeout(() => {
-    $('#heroHome').css('background-image', 'url(../img/mikeHomepage2.jpg)');
+    $("#heroHome").css("background-image", "url(../img/mikeHomepage2.jpg)");
     setTimeout(() => {
-      $('#heroHome').css('background-image', 'url(../img/mikeHomepage3.jpg)');
+      $("#heroHome").css("background-image", "url(../img/mikeHomepage3.jpg)");
       setTimeout(() => {
-        $('#heroHome').css('background-image', 'url(../img/mikeHomepage.jpg)');
+        $("#heroHome").css("background-image", "url(../img/mikeHomepage.jpg)");
         setTimeout(() => {
-          $('#heroHome').css(
-            'background-image',
-            'url(../img/mikeHomepage2.jpg)',
+          $("#heroHome").css(
+            "background-image",
+            "url(../img/mikeHomepage2.jpg)",
           );
           setTimeout(() => {
-            $('#heroHome').css(
-              'background-image',
-              'url(../img/mikeHomepage3.jpg)',
+            $("#heroHome").css(
+              "background-image",
+              "url(../img/mikeHomepage3.jpg)",
             );
             setTimeout(() => {
-              $('#heroHome').css(
-                'background-image',
-                'url(../img/mikeHomepage.jpg)',
+              $("#heroHome").css(
+                "background-image",
+                "url(../img/mikeHomepage.jpg)",
               );
             }, 15000);
           }, 15000);
@@ -48,7 +57,7 @@ $(function () {
   }, 15000);
 
   //Tradeshow Season Fade In
-  $('.tradeshowSeason').animate(
+  $(".tradeshowSeason").animate(
     {
       opacity: 1,
     },
@@ -56,7 +65,7 @@ $(function () {
   );
 
   //Ames Fade In
-  $('.ames').animate(
+  $(".ames").animate(
     {
       opacity: 1,
     },
@@ -64,7 +73,7 @@ $(function () {
   );
 
   //Connect Fade In
-  $('.connect').animate(
+  $(".connect").animate(
     {
       opacity: 1,
     },
@@ -79,22 +88,22 @@ $(function () {
   //Smooth Scroll on #featured #about and #gaugesMap
   var scrollFeatured = new SmoothScroll('a[href="#featured"]', {
     speed: 800,
-    easing: 'easeInOutQuart',
+    easing: "easeInOutQuart",
   });
 
   var scrollAbout = new SmoothScroll('a[href="#about"]', {
     speed: 800,
-    easing: 'easeInOutQuart',
+    easing: "easeInOutQuart",
   });
 
   var scrollGaugesMap = new SmoothScroll('a[href="#gaugesMap"]', {
     speed: 800,
-    easing: 'easeInOutQuart',
+    easing: "easeInOutQuart",
   });
 
   //Enable Bootstrap 4 Popovers
   $('[data-hover="popover"]').popover({
-    trigger: 'hover',
+    trigger: "hover",
   });
 
   //Enable Bootstrap 4 ToolTips
@@ -104,15 +113,15 @@ $(function () {
   var offsetTop = $(window).height() - 500;
 
   $(window).scroll(function () {
-    if ($('html').scrollTop() > offsetTop && $(document).width() > 700) {
-      $('#scrollBtn').fadeIn();
+    if ($("html").scrollTop() > offsetTop && $(document).width() > 700) {
+      $("#scrollBtn").fadeIn();
     } else {
-      $('#scrollBtn').fadeOut();
+      $("#scrollBtn").fadeOut();
     }
   });
 
-  $('#scrollBtn').on('click', function () {
-    $('html').animate(
+  $("#scrollBtn").on("click", function () {
+    $("html").animate(
       {
         scrollTop: 0,
       },
@@ -128,23 +137,23 @@ $(function () {
   });
 
   //Load Youtube Videos on Click
-  $('.youtubeEmbed').each(function () {
+  $(".youtubeEmbed").each(function () {
     // Set the BG image from the youtube ID
     $(this).css(
-      'background-image',
-      'url(//i.ytimg.com/vi/' + this.id + '/hqdefault.jpg)',
+      "background-image",
+      "url(//i.ytimg.com/vi/" + this.id + "/hqdefault.jpg)",
     );
     // Click the video div
-    $(document).delegate('#' + this.id, 'click', function () {
+    $(document).delegate("#" + this.id, "click", function () {
       // Build embed URL
       var iframe_url =
-        '//www.youtube.com/embed/' + this.id + '?autoplay=1&autohide=1';
+        "//www.youtube.com/embed/" + this.id + "?autoplay=1&autohide=1";
       // Grab extra parameters set on div
-      if ($(this).data('params')) iframe_url += '&' + $(this).data('params');
+      if ($(this).data("params")) iframe_url += "&" + $(this).data("params");
       // Build iframe tag
-      var iframe = $('<iframe/>', {
-        allowfullscreen: 'allowfullscreen',
-        frameborder: '0',
+      var iframe = $("<iframe/>", {
+        allowfullscreen: "allowfullscreen",
+        frameborder: "0",
         src: iframe_url,
       });
       // Replace the YouTube thumbnail with YouTube HTML5 Player
@@ -153,10 +162,10 @@ $(function () {
   }); // /each video
 
   //End Capital Business Beat video when modal closes on corporate news page
-  $('#capitalBusiness').on('hidden.bs.modal', function (e) {
-    $('#capitalBusiness iframe').attr(
-      'src',
-      $('#capitalBusiness iframe').attr('src'),
+  $("#capitalBusiness").on("hidden.bs.modal", function (e) {
+    $("#capitalBusiness iframe").attr(
+      "src",
+      $("#capitalBusiness iframe").attr("src"),
     );
   });
 });
