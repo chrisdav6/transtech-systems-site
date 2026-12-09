@@ -387,7 +387,73 @@ test("Sales and Repair Requests generate expected emails after successful reCAPT
       "/products/repairRequest",
     );
 
-    // One Sales email + two Repair emails.
+    // Verify GA4 conversion tracking after a successful Repair Request.
+    const serviceEventPattern =
+      /gtag\s*\(\s*['"]event['"]\s*,\s*['"]service_request_submit['"]/;
+
+    const repairPageUrl =
+      "http://127.0.0.1:" + port + "/products/repairRequest";
+
+    const repairPageHeaders = {
+      Cookie: repairResponse.headers.get("set-cookie").split(";")[0],
+      "User-Agent": "Mozilla/5.0 Chrome/120.0.0.0",
+      "X-Forwarded-For": repairCustomerIp,
+    };
+
+    const repairSuccessPage = await fetch(repairPageUrl, {
+      headers: repairPageHeaders,
+    });
+
+    assert.equal(repairSuccessPage.status, 200);
+
+    const repairSuccessHtml = await repairSuccessPage.text();
+
+    assert.match(
+      repairSuccessHtml,
+      /Repair request has been sent\. Thank You!/,
+    );
+
+    assert.match(
+      repairSuccessHtml,
+      serviceEventPattern,
+      "Successful Repair Request should render service conversion tracking",
+    );
+
+    assert.doesNotMatch(
+      repairSuccessHtml,
+      leadEventPattern,
+      "Repair Requests must not generate sales leads",
+    );
+
+    // Refreshing must not generate another service conversion.
+    const repairRefreshedPage = await fetch(repairPageUrl, {
+      headers: repairPageHeaders,
+    });
+
+    assert.equal(repairRefreshedPage.status, 200);
+
+    assert.doesNotMatch(
+      await repairRefreshedPage.text(),
+      serviceEventPattern,
+      "Refreshing must not generate another service conversion",
+    );
+
+    // Ordinary page visits must not generate service conversions.
+    const repairOrdinaryPage = await fetch(repairPageUrl, {
+      headers: {
+        "User-Agent": "Mozilla/5.0 Chrome/120.0.0.0",
+      },
+    });
+
+    assert.equal(repairOrdinaryPage.status, 200);
+
+    assert.doesNotMatch(
+      await repairOrdinaryPage.text(),
+      serviceEventPattern,
+      "Ordinary page visits must not generate service conversions",
+    );
+
+    // Three Sales emails + two Repair emails.
     assert.equal(sentEmails.length, 5);
 
     // Internal Repair Request notification.
@@ -439,6 +505,29 @@ test("Sales and Repair Requests generate expected emails after successful reCAPT
       "/products/repairRequest",
     );
 
+    // Rejected Repair Requests must not generate conversions.
+    const rejectedRepairPage = await fetch(repairPageUrl, {
+      headers: {
+        ...repairPageHeaders,
+        Cookie: internationalResponse.headers.get("set-cookie").split(";")[0],
+      },
+    });
+
+    assert.equal(rejectedRepairPage.status, 200);
+
+    const rejectedRepairHtml = await rejectedRepairPage.text();
+
+    assert.match(
+      rejectedRepairHtml,
+      /Please acknowledge our privacy policy to continue/,
+    );
+
+    assert.doesNotMatch(
+      rejectedRepairHtml,
+      serviceEventPattern,
+      "Rejected Repair Requests must not generate conversions",
+    );
+
     // No additional emails should have been generated.
     assert.equal(sentEmails.length, 5);
 
@@ -467,6 +556,26 @@ test("Sales and Repair Requests generate expected emails after successful reCAPT
       consentedResponse.headers.get("location"),
       "/products/repairRequest",
     );
+
+    // Successful international Repair Requests must generate conversions.
+    const consentedRepairPage = await fetch(repairPageUrl, {
+      headers: {
+        ...repairPageHeaders,
+        Cookie: consentedResponse.headers.get("set-cookie").split(";")[0],
+      },
+    });
+
+    assert.equal(consentedRepairPage.status, 200);
+
+    const consentedRepairHtml = await consentedRepairPage.text();
+
+    assert.match(
+      consentedRepairHtml,
+      /Repair request has been sent\. Thank You!/,
+    );
+
+    assert.match(consentedRepairHtml, serviceEventPattern);
+    assert.doesNotMatch(consentedRepairHtml, leadEventPattern);
 
     // An accepted Repair Request generates two additional emails.
     assert.equal(sentEmails.length, 7);
