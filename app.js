@@ -1025,7 +1025,7 @@ app.post(
         "error",
         "One or more fields exceed the allowed length or contain invalid data.",
       );
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     //Sanitize incoming data
@@ -1055,13 +1055,13 @@ app.post(
         "error",
         "Please complete all required fields and provide a valid email address.",
       );
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Validate the quantity of units submitted for service.
     if (!/^[1-9]\d*$/.test(repairQty)) {
       req.flash("error", "Please enter a valid quantity of units for service.");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Accept only products listed on the Repair Request form.
@@ -1078,7 +1078,7 @@ app.post(
 
     if (!validRepairProducts.includes(repairProduct)) {
       req.flash("error", "Please select a valid product for repair.");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Accept only estimate options listed on the form.
@@ -1091,13 +1091,13 @@ app.post(
 
     if (!validEstimateOptions.includes(estimate)) {
       req.flash("error", "Please select a valid repair estimate option.");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Validate country selection.
     if (!validateCountry(country)) {
       req.flash("error", "Please select a valid country.");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Require distributor-sharing consent for international customers.
@@ -1106,7 +1106,7 @@ app.post(
       req.body.confirmPrivacy !== "yes"
     ) {
       req.flash("error", "Please acknowledge our privacy policy to continue.");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     //Google captcha code
@@ -1116,7 +1116,7 @@ app.post(
       req.body["g-recaptcha-response"] === null
     ) {
       req.flash("error", "Please select google captcha");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Verify reCAPTCHA before processing the request
@@ -1127,7 +1127,7 @@ app.post(
 
     if (!captchaValid) {
       req.flash("error", "Failed captcha verification");
-      return res.redirect("/products/repairRequest");
+      return redirectWithSession(req, res, "/products/repairRequest");
     }
 
     // Send the service request using the shared SMTP transporter.
@@ -1197,7 +1197,7 @@ app.post(
       );
     }
 
-    return res.redirect("/products/repairRequest");
+    return redirectWithSession(req, res, "/products/repairRequest");
   },
 );
 

@@ -787,3 +787,27 @@ footer {
     max-width: 280px;
   }
 }
+
+// Compact mobile hero layout
+@media screen and (max-width: 576px) {
+  #heroHome {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 1em 40px;
+
+    .hero-content {
+      h1 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1.25rem;
+      }
+    }
+
+    .hero-cta {
+      margin-top: 20px;
+      gap: 10px;
+    }
+  }
+}

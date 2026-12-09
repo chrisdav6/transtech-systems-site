@@ -21,6 +21,16 @@
 							<% if(flash && flash.success && flash.success.length> 0) { %>
 								<div class="alert alert-success alert-dismissible fade show" role="alert">
 									<%= flash.success %>
+<% if (flash.success.includes("Repair request has been sent. Thank You!")) { %>
+    <script>
+        if (typeof gtag === "function") {
+            gtag("event", "service_request_submit", {
+                form_name: "service_request",
+                method: "website"
+            });
+        }
+    </script>
+<% } %>
 										<button type="button" class="close" data-dismiss="alert" aria-label="Close">
 											<span aria-hidden="true">&times;</span>
 										</button>
@@ -507,6 +517,43 @@
 
 												<button class="btn btn-outline-success btn-lg submit-btn ml-0 ml-lg-auto mt-4">Submit</button>
 											</form>
+
+<script>
+(function () {
+    const form = document.getElementById("repairRequestForm");
+    if (!form) return;
+
+    let formStarted = false;
+
+    function trackFormStart(event) {
+        const field = event.target;
+
+        if (formStarted || !event.isTrusted) return;
+        if (!field.matches("input, select, textarea")) return;
+
+        if (
+            field.id === "website_url" ||
+            field.name === "g-recaptcha-response" ||
+            field.type === "hidden"
+        ) return;
+
+        if (typeof gtag !== "function") return;
+
+        formStarted = true;
+
+        gtag("event", "service_request_form_start", {
+            form_name: "service_request",
+            method: "website"
+        });
+
+        form.removeEventListener("input", trackFormStart);
+        form.removeEventListener("change", trackFormStart);
+    }
+
+    form.addEventListener("input", trackFormStart);
+    form.addEventListener("change", trackFormStart);
+})();
+</script>
 				</div>
 
 			</div>
