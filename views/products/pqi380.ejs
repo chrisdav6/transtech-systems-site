@@ -44,7 +44,6 @@
         <div class="col">
           <div class="productLinks">
             <a href="/pdf/pqi380brochure.pdf" class="btn productLinkBtn mb-2 mb-lg-0" role="button" aria-disabled="true" target="_blank">Brochure</a>
-            <a href="/pdf/nuclearTradeIn.pdf" class="btn productLinkBtn mb-2 mb-lg-0" role="button" aria-disabled="true" target="_blank">Nuke Trade-In</a>
             <button class="btn productLinkBtn mb-2 mb-lg-0" data-id="PQI 380 Manual" data-toggle="modal" data-target="#manualDownload">Manual</button>
             <button class="btn productLinkBtn mb-2 mb-lg-0" data-id="PQI 380 QuickStart Guide" data-toggle="modal" data-target="#manualDownload">Quick Start Guide</button>
             <a href="/pdf/PQI%20Report.xls" class="btn productLinkBtn mb-2 mb-lg-0" role="button" aria-disabled="true" target="_blank">Report Template</a>
@@ -69,7 +68,7 @@
             <h1 class="text-light">PQI 380</h1>
             <hr>
             <h3 class="secondary-text">Non-Nuclear Asphalt Density Gauge</h3>
-            <a class="btn btn-outline-light btn-lg mt-3" href="/products/pqi380Plus"><i class="fas fa-arrow-right"></i> Explore PQI 380+</a>
+            <span class="btn btn-outline-light btn-lg mt-3" style="cursor: default;"><i class="fas fa-minus-circle" aria-hidden="true"></i> Discontinued</span>
           </div>
         </div>
         <div class="col-md-6">
@@ -114,17 +113,17 @@
         <div class="col">
           <p class="lead discontinued mb-4">
             NOTICE: Manufacturing of the PQI 380 non-nuclear asphalt density
-            gauge has been discontinued. Limited quantities may still be
-            available. Please contact TransTech Systems for availability.
+            gauge has been discontinued, and the product is no longer available
+            for purchase from TransTech Systems.
           </p>
 
           <p class="lead mb-0">
-            The TransTech Systems PQI 380 is a proven <span>non-nuclear</span> asphalt
-            density gauge designed for fast, reliable pavement quality
-            control. Featuring a touchscreen interface, user-friendly
-            graphical controls, and Microsoft Windows CE, the PQI 380
-            has helped paving professionals efficiently measure and
-            monitor asphalt density.
+            TransTech Systems will continue to provide repairs, replacement
+            parts, annual calibration, and technical support for existing
+            PQI 380 customers, subject to the availability of necessary
+            components. This page will remain available as a reference for
+            users who need access to manuals, technical documentation,
+            and product information.
           </p>
         </div>
       </div>
@@ -133,52 +132,7 @@
   </section>
   <!-- /intro section -->
 
-  <!-- next-generation PQI gauges -->
-  <section id="pqiNextGeneration" class="py-5">
-    <div class="container text-center text-md-left">
-
-      <h2>Explore the Next Generation of PQI Gauges</h2>
-      <hr>
-
-      <p class="lead mb-4 font-weight-normal">
-        Looking to upgrade your asphalt density testing equipment?
-        Discover the latest non-nuclear asphalt density gauges from
-        TransTech Systems, designed to meet the needs of today's
-        paving contractors and quality control professionals.
-      </p>
-
-      <div class="row">
-
-        <!-- PQI 380+ -->
-        <div class="col-md-6 mb-4 mb-md-0">
-          <h3>PQI 380+</h3>
-          <p class="lead font-weight-normal">
-            Our flagship non-nuclear asphalt density gauge,
-            featuring advanced measurement capabilities and
-            real-time cloud connectivity through TransTech Connect.
-          </p>
-          <a href="/products/pqi380Plus" class="btn btn-outline-dark btn-lg">
-            Explore PQI 380+
-          </a>
-        </div>
-
-        <!-- PQI 380go -->
-        <div class="col-md-6">
-          <h3>PQI 380go</h3>
-          <p class="lead font-weight-normal">
-            A streamlined, cost-effective non-nuclear asphalt
-            density gauge for contractors who need reliable
-            density measurements without unnecessary complexity.
-          </p>
-          <a href="/products/pqi380go" class="btn btn-outline-dark btn-lg">
-            Explore PQI 380go
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <!-- /next-generation PQI gauges -->
+  <%- include('./partials/pqiNextGeneration') %>
 
 
   <!--Vid Section-->
@@ -323,7 +277,9 @@
             <li class="list-group-item"><span>A:</span> 4 hours.</li>
             <li class="list-group-item active"><span class="yellow">Q:</span> Will the PQI 380 operate while charging? <i class="fas fa-bolt" style="color: #FFDE00;"></i></li>
             <li class="list-group-item"><span>A:</span> No, the PQI 380 is not operable while charging. An external
-              battery charger can be purchased along with a second battery pack. Contact sales at <a class="standard-link" href="tel:18007246306">1-800-724-6306</a> for more information.</li>
+              battery charger and additional battery pack may be available,
+              subject to remaining inventory. Contact TransTech Systems at
+              <a class="standard-link" href="tel:18007246306">1-800-724-6306</a> for more information.</li>
             <li class="list-group-item active"><span class="yellow">Q:</span> How will I know when the PQI 380 is fully
               charged? <i class="fas fa-bolt" style="color: #FFDE00;"></i></li>
             <li class="list-group-item"><span>A:</span> When the LED indicator on the back of the gauge changes from red
@@ -352,17 +308,22 @@
               significant asphalt build up on the sensor. Be sure to clean the sensor after each days use.</li>
             <li class="list-group-item active"><span class="yellow">Q:</span> Does TransTech provide training for the PQI
               380?</li>
-            <li class="list-group-item"><span>A:</span> We welcome individuals to come to the TransTech Systems <a class="standard-link" href="/products/contactCorporate">facility in NY</a>, free of charge, for training.
-              Please call toll-free <a class="standard-link" href="tel:18007246306">1-800-724-6306</a> to arrange dates
-              and for any additional training information.</li>
-            <li class="list-group-item active"><span class="yellow">Q:</span> Is the PQI 380 available in languages other
+            <li class="list-group-item"><span>A:</span> Please contact TransTech Systems toll-free at
+              <a class="standard-link" href="tel:18007246306">1-800-724-6306</a>
+              for information regarding training and technical support for
+              existing PQI 380 customers.</li>
+            <li class="list-group-item active"><span class="yellow">Q:</span> Does the PQI 380 support languages other
               than English? <i class="fas fa-globe" style="color: #00a9ff;"></i></li>
-            <li class="list-group-item"><span>A:</span> Yes, we can also program the interface for Chinese, French,
-              German, Japanese, Norwegian, Polish, Russian, Spanish or Swedish.</li>
-            <li class="list-group-item active"><span class="yellow">Q:</span> What type of warranty is available with a
-              new PQI 380?</li>
-            <li class="list-group-item"><span>A:</span> We offer a 1 year warranty on parts and labor for issues related
-              to materials and workmanship on all new PQI 380's.</li>
+            <li class="list-group-item"><span>A:</span> Yes, the PQI 380 interface supports Chinese, French,
+              German, Japanese, Norwegian, Polish, Russian, Spanish and Swedish.
+              Contact TransTech Systems for assistance with language configuration.</li>
+            <li class="list-group-item active"><span class="yellow">Q:</span> What warranty coverage was provided with the
+              PQI 380?</li>
+            <li class="list-group-item"><span>A:</span> The PQI 380 was originally sold with a one-year warranty
+              on parts and labor for issues related to materials and workmanship.
+              Existing customers should contact TransTech Systems at
+              <a class="standard-link" href="tel:18007246306">1-800-724-6306</a>
+              for information regarding their warranty coverage.</li>
           </ul>
         </div>
       </div>

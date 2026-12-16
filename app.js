@@ -141,10 +141,21 @@ const holidayClosure = {
   expiresAt: new Date("2027-01-04T00:00:00-05:00"),
 };
 
-// Holiday announcement visibility for EJS templates.
+// Product announcement configuration (Eastern Time).
+const productAnnouncement = {
+  enabled: true,
+  expiresAt: new Date("2027-02-16T00:00:00-05:00"),
+};
+
+// Temporary announcement visibility for EJS templates.
 app.use((req, res, next) => {
+  const now = new Date();
+
   res.locals.showHolidayClosure =
-    holidayClosure.enabled && new Date() < holidayClosure.expiresAt;
+    holidayClosure.enabled && now < holidayClosure.expiresAt;
+
+  res.locals.showProductAnnouncement =
+    productAnnouncement.enabled && now < productAnnouncement.expiresAt;
 
   next();
 });

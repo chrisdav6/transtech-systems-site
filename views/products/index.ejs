@@ -174,21 +174,27 @@
       <!-- Featured -->
       <section id="featured" class="bg-light text-center">
         <div class="container">
+
           <h1 class="title">Our Products</h1>
           <hr>
 
           <p class="lead mb-5">
-            Explore our latest non-nuclear asphalt density gauges,
+            Explore our next generation of non-nuclear asphalt density gauges,
             including the
             <a class="standard-link" href="/products/pqi380Plus">PQI 380+</a>
             with advanced measurement capabilities and cloud connectivity,
             and the
             <a class="standard-link" href="/products/pqi380go">PQI 380go</a>,
             a streamlined, cost-effective solution for asphalt density testing.
+            <% if (showProductAnnouncement) { %>
+              These gauges replace the original
+              <a class="standard-link" href="/products/pqi380">PQI 380</a>,
+              which has officially been discontinued.
+            <% } %>
           </p>
 
           <!-- all products -->
-          <div class="row align-items-center mb-4">
+          <div class="row align-items-center mb-4 pt-md-4">
 
             <!-- PQI 380+ -->
             <div class="col-lg-4 col-md-6 mb-5">
@@ -230,29 +236,6 @@
 
                 <div class="lead mt-3">
                   <p class="mb-0">The PQI 380go conforms to</p>
-                  <a class="standard-link" href="https://www.astm.org/Standards/D7113.htm" target="_blank" rel="noopener noreferrer">ASTM D7113</a><br>
-                  <a class="standard-link" href="https://www.transportation.org" target="_blank" rel="noopener noreferrer">AASHTO T 343</a>
-                </div>
-              </div>
-            </div>
-
-            <!-- PQI 380 -->
-            <div class="col-lg-4 col-md-6 mb-5">
-              <div class="card border-none">
-                <a href="/products/pqi380" class="card-link">
-                  <img class="card-img-top mx-auto mt-4 mt-lg-0" src="../img/pqi380-featured.png" alt="PQI 380 Non-Nuclear Asphalt Density Gauge">
-                  <div class="card-body pb-0">
-                    <h3 class="card-title">PQI 380 Non-Nuclear Asphalt Density Gauge</h3>
-                  </div>
-                </a>
-
-                <p class="lead mb-0">
-                  Our proven non-nuclear asphalt density gauge,
-                  predecessor to the next-generation PQI models.
-                </p>
-
-                <div class="lead mt-3">
-                  <p class="mb-0">The PQI 380 conforms to</p>
                   <a class="standard-link" href="https://www.astm.org/Standards/D7113.htm" target="_blank" rel="noopener noreferrer">ASTM D7113</a><br>
                   <a class="standard-link" href="https://www.transportation.org" target="_blank" rel="noopener noreferrer">AASHTO T 343</a>
                 </div>
@@ -380,10 +363,15 @@
             <div class="col-lg-8">
               <h1 class="title">Discontinued Gauges</h1>
               <hr>
-              <p class="lead mb-5">A few of our legacy non-nuclear asphalt density gauges have been discontinued, select your
-                gauge and click below to find out more</p>
-              <button class="btn btn-outline-dark announce-btn btn-large mr-0 mr-md-4 mb-3 mb-md-0" type="button" data-toggle="modal" data-target=".pqi300-modal">PQI 300</button>
-              <button class="btn btn-outline-dark announce-btn btn-large" type="button" data-toggle="modal" data-target=".pqi301-modal">PQI 301</button>
+              <p class="lead mb-5">
+                Select a discontinued non-nuclear asphalt density gauge below
+                for information about product support, documentation, and upgrade options.
+              </p>
+              <div class="d-flex flex-wrap justify-content-center">
+                <button class="btn btn-outline-dark announce-btn btn-large mx-2 mb-3" type="button" data-toggle="modal" data-target=".pqi380-modal">PQI 380</button>
+                <button class="btn btn-outline-dark announce-btn btn-large mx-2 mb-3" type="button" data-toggle="modal" data-target=".pqi301-modal">PQI 301</button>
+                <button class="btn btn-outline-dark announce-btn btn-large mx-2 mb-3" type="button" data-toggle="modal" data-target=".pqi300-modal">PQI 300</button>
+              </div>
             </div>
 
           </div>
@@ -395,44 +383,48 @@
 
       <!-- Modals -->
 
-      <!-- PQI 300 Modal -->
-      <div class="modal fade pqi300-modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <!-- PQI 380 Modal -->
+      <div class="modal fade pqi380-modal" tabindex="-1" role="dialog" aria-labelledby="pqi380ModalTitle" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
           <div class="modal-content">
             <div class="modal-header">
-              <h3 class="modal-title">PQI 300 Discontinued</h3>
+              <h3 class="modal-title" id="pqi380ModalTitle">PQI 380 Discontinued</h3>
               <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <div class="modal-body text-center">
-              <img class="my-5" src="../img/pqi300.png" alt="Discontinued PQI 300 Non-Nuclear Asphalt Density Gauge">
+              <img class="img-fluid my-5" src="../img/pqi380-featured.png" alt="Discontinued PQI 380 Non-Nuclear Asphalt Density Gauge" style="max-width: 300px; width: 100%;">
               <p class="lead">
-                As of December 31, 2014, TransTech will no longer repair the PQI Model 300, due to the
-                unavailability of the electronic component parts used in this product. We are also not
-                able to perform an upgrade on this equipment.
+                Manufacturing of the PQI 380 non-nuclear asphalt density gauge
+                has been discontinued, and the product is no longer available
+                for purchase from TransTech Systems.
               </p>
               <p class="lead">
-                If your PQI 300 is still in good working condition and you wish to continue using it,
-                please do so! TransTech will be able to perform annual calibration on the PQI 300, just
-                not provide repair parts or service.
+                TransTech Systems will continue to provide repairs, replacement
+                parts, annual calibration, and technical support for existing
+                PQI 380 customers, subject to the availability of necessary
+                components.
               </p>
               <p class="lead">
                 Looking to upgrade to the latest non-nuclear asphalt density technology?
                 Explore the <a href="/products/pqi380Plus" class="standard-link">PQI 380+</a>
-                for advanced features and real-time cloud connectivity, or the
-                <a href="/products/pqi380go" class="standard-link">PQI 380go</a>
+                for advanced measurement capabilities and real-time cloud connectivity,
+                or the <a href="/products/pqi380go" class="standard-link">PQI 380go</a>
                 for a streamlined, cost-effective approach to asphalt density testing.
               </p>
               <p class="lead">
-                If you have any questions about the discontinuation of the PQI 300,
-                or about our latest non-nuclear asphalt density gauges,
-                please contact your local representative at 518-370-5558 or 1-800-724-6306.
+                If you have any questions about the discontinuation of the PQI 380
+                or our latest non-nuclear asphalt density gauges, please contact
+                us at <a href="tel:18007246306" class="standard-link">1-800-724-6306</a>.
               </p>
               <p class="lead">
-                We truly appreciate our past business with you, and look forward to our continue future
-                together.
+                Thank you for your continued trust in TransTech Systems.
+                We look forward to supporting your quality control needs.
               </p>
+              <div class="mt-4 mb-4">
+                <a href="/products/pqi380" class="btn btn-outline-dark btn-lg">PQI 380 Legacy Product Page</a>
+              </div>
               <p class="lead">
                 A list of our distributors can be found on our website:
               </p>
@@ -448,38 +440,100 @@
 
 
       <!-- PQI 301 Modal -->
-      <div class="modal fade pqi301-modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal fade pqi301-modal" tabindex="-1" role="dialog" aria-labelledby="pqi301ModalTitle" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
           <div class="modal-content">
             <div class="modal-header">
-              <h3 class="modal-title">PQI 301 Discontinued</h3>
+              <h3 class="modal-title" id="pqi301ModalTitle">PQI 301 Discontinued</h3>
               <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <div class="modal-body text-center">
-              <img class="my-5" src="../img/pqi-301.png" alt="Discontinued PQI 301 Non-Nuclear Asphalt Density Gauge">
+              <img class="img-fluid my-5" src="../img/pqi301-featured.png" alt="Discontinued PQI 301 Non-Nuclear Asphalt Density Gauge" style="max-width: 300px; width: 100%;">
               <p class="lead">
-                As of December 31, 2016, TransTech will no longer manufacture the PQI Model 301. We will
-                continue to service the PQI 301, as long as we are able to purchase the electronic components
-                used in this product. We will also continue to provide annual re-calibration on the PQI 301.
+                Manufacturing of the PQI 301 non-nuclear asphalt density gauge
+                was discontinued on December 31, 2016, and the product is no
+                longer available for purchase from TransTech Systems.
               </p>
               <p class="lead">
-                As electronic components for the PQI 301 become harder to source,
-                you may want to consider upgrading to our latest non-nuclear asphalt density technology.
-                The <a href="/products/pqi380Plus" class="standard-link">PQI 380+</a>
-                offers advanced measurement capabilities and real-time cloud connectivity,
-                while the <a href="/products/pqi380go" class="standard-link">PQI 380go</a>
-                provides a streamlined, cost-effective solution for asphalt density testing.
+                TransTech Systems will continue to provide repairs and replacement
+                parts for existing PQI 301 customers, subject to the availability
+                of necessary components. We will also continue to provide
+                annual calibration.
               </p>
               <p class="lead">
-                If you have any questions about the discontinuation of the PQI 301,
-                or about our latest non-nuclear asphalt density gauges,
-                please contact us at 1-800-724-6306.
+                Looking to upgrade to the latest non-nuclear asphalt density technology?
+                Explore the <a href="/products/pqi380Plus" class="standard-link">PQI 380+</a>
+                for advanced measurement capabilities and real-time cloud connectivity,
+                or the <a href="/products/pqi380go" class="standard-link">PQI 380go</a>
+                for a streamlined, cost-effective approach to asphalt density testing.
               </p>
               <p class="lead">
-                We truly appreciate our past business with you, and look forward to our continue future
-                together.
+                If you have any questions about the discontinuation of the PQI 301
+                or our latest non-nuclear asphalt density gauges, please contact
+                us at <a href="tel:18007246306" class="standard-link">1-800-724-6306</a>.
+              </p>
+              <p class="lead">
+                Thank you for your continued trust in TransTech Systems.
+                We look forward to supporting your quality control needs.
+              </p>
+              <div class="mt-4 mb-4">
+                <a href="/products/pqi301" class="btn btn-outline-dark btn-lg">PQI 301 Legacy Product Page</a>
+              </div>
+              <p class="lead">
+                A list of our distributors can be found on our website:
+              </p>
+              <div class="distributor-buttons mt-4 mb-3">
+                <a href="/products/distributorsUnitedStates" class="btn btn-outline-success btn-lg d-block d-md-inline-block mr-0 mr-md-4 mb-3 mb-lg-0">USA
+                  Distributors</a>
+                <a href="/products/distributorsInternational" class="btn btn-outline-success btn-lg d-block d-md-inline-block">International Distributors</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- PQI 300 Modal -->
+      <div class="modal fade pqi300-modal" tabindex="-1" role="dialog" aria-labelledby="pqi300ModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title" id="pqi300ModalTitle">PQI 300 Discontinued</h3>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+            <div class="modal-body text-center">
+              <img class="img-fluid my-5" src="../img/pqi300.png" alt="Discontinued PQI 300 Non-Nuclear Asphalt Density Gauge" style="max-width: 300px; width: 100%;">
+              <p class="lead">
+                The PQI 300 non-nuclear asphalt density gauge has been
+                discontinued and is no longer available for purchase
+                from TransTech Systems.
+              </p>
+              <p class="lead">
+                Due to the unavailability of necessary electronic components,
+                TransTech Systems has been unable to provide repairs,
+                replacement parts, or equipment upgrades for the PQI 300
+                since December 31, 2014. However, we will continue to provide
+                annual calibration for existing PQI 300 customers.
+              </p>
+              <p class="lead">
+                Looking to upgrade to the latest non-nuclear asphalt density technology?
+                Explore the <a href="/products/pqi380Plus" class="standard-link">PQI 380+</a>
+                for advanced measurement capabilities and real-time cloud connectivity,
+                or the <a href="/products/pqi380go" class="standard-link">PQI 380go</a>
+                for a streamlined, cost-effective approach to asphalt density testing.
+              </p>
+              <p class="lead">
+                If you have any questions about the discontinuation of the PQI 300
+                or our latest non-nuclear asphalt density gauges, please contact
+                us at <a href="tel:18007246306" class="standard-link">1-800-724-6306</a>.
+              </p>
+              <p class="lead">
+                Thank you for your continued trust in TransTech Systems.
+                We look forward to supporting your quality control needs.
               </p>
               <p class="lead">
                 A list of our distributors can be found on our website:
@@ -493,5 +547,6 @@
           </div>
         </div>
       </div>
+
 
       <%- include('./partials/index_footer') %>
