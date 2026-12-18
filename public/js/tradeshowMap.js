@@ -575,7 +575,7 @@ async function initMap() {
     [
       '<div class="map-text">' +
         '<img class="d-block mb-3" width="100" src="../img/paiky-logo.png">' +
-        "<span>PAIKY 2027 Winter Training School</span><br>" +
+        "<span>PAIKY 2027 Winter Training School - Booth #27</span><br>" +
         "<hr>" +
         "Louisville, KY<br>" +
         "March 3-5, 2027<br>" +
