@@ -43,6 +43,10 @@ const pages = [
     ],
   },
   {
+    route: '/products/sdg200plus',
+    expected: 'SDG 200+',
+  },
+  {
     route: '/products/nwjm',
     manuals: ['NWJM Manual', 'NWJM Thin Lift Manual'],
   },
@@ -79,6 +83,43 @@ test('renders homepage, product pages, and centralized manual forms', async (t) 
     });
 
     const port = server.address().port;
+
+
+    await t.test('SDG 200+ sales inquiry preselection', async () => {
+      const scenarios = [
+        { query: '', checked: false },
+        { query: '?product=sdg200plus', checked: true },
+        { query: '?product=unknown', checked: false },
+      ];
+
+      for (const scenario of scenarios) {
+        const response = await fetch(
+          'http://127.0.0.1:' + port +
+          '/products/salesRequest' + scenario.query,
+          {
+            headers: {
+              'User-Agent': 'Mozilla/5.0 Chrome/120.0.0.0',
+            },
+          },
+        );
+
+        assert.equal(response.status, 200);
+
+        const html = await response.text();
+        const checkbox = html.match(
+          /<input\b[^>]*\bid="soilDensityPlus"[^>]*>/i
+        );
+
+        assert.ok(checkbox, 'SDG 200+ checkbox should exist');
+        assert.match(checkbox[0], /value="SDG 200\+"/);
+
+        assert.equal(
+          /\bchecked(?:\s|=|>)/i.test(checkbox[0]),
+          scenario.checked,
+          'Unexpected checkbox state for ' + scenario.query
+        );
+      }
+    });
 
     for (const page of pages) {
       await t.test(`GET ${page.route}`, async () => {
