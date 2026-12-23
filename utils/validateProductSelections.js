@@ -2,6 +2,7 @@ const allowedSelections = new Set([
   "PQI 380 Plus",
   "PQI 380go",
   "SDG 200",
+  "SDG 200+",
   "SWM",
   "NWJM",
   "PTS 3000",

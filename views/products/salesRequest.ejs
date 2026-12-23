@@ -477,8 +477,6 @@
 												<div class="form-group mt-4">
 													<p class="mb-3">Please send me information on</p>
 
-
-
 													<div class="form-check ml-3 mt-2">
 														<input class="form-check-input mt-2" type="checkbox" name="moreInfo" id="asphaltDensityPlus" value="PQI 380 Plus">
 														<label class="form-check-label" for="asphaltDensityPlus">PQI 380+ - Non-Nuclear Asphalt Density Gauge</label>
@@ -490,6 +488,13 @@
 													<div class="form-check ml-3 mt-2">
 														<input class="form-check-input mt-2" type="checkbox" name="moreInfo" id="soilDensity" value="SDG 200">
 														<label class="form-check-label" for="soilDensity">SDG 200 - Non-Nuclear Soil Density Gauge</label>
+													</div>
+													<div class="form-check ml-3 mt-2">
+														<input class="form-check-input mt-2" type="checkbox" name="moreInfo" id="soilDensityPlus" value="SDG 200+" <%=(typeof preselectSdg200Plus !=='undefined' && preselectSdg200Plus) ? 'checked' : '' %>>
+
+														<label class="form-check-label" for="soilDensityPlus">
+															SDG 200+ - Non-Nuclear Soil Density Gauge (Coming Soon)
+														</label>
 													</div>
 													<div class="form-check ml-3 mt-2">
 														<input class="form-check-input mt-2" type="checkbox" name="moreInfo" id="swm" value="SWM">
@@ -540,40 +545,40 @@
 	<!-- /contact Section -->
 
 	<script>
-    (function () {
-        const form = document.getElementById('salesRequestForm');
+		(function () {
+			const form = document.getElementById('salesRequestForm');
 
-        if (!form) return;
+			if (!form) return;
 
-        let formStarted = false;
+			let formStarted = false;
 
-        function trackFormStart(event) {
-            const field = event.target;
+			function trackFormStart(event) {
+				const field = event.target;
 
-            if (formStarted || !event.isTrusted) return;
+				if (formStarted || !event.isTrusted) return;
 
-            if (!field.matches('input, select, textarea')) return;
+				if (!field.matches('input, select, textarea')) return;
 
-            if (field.id === 'website_url' ||
-                field.name === 'g-recaptcha-response' ||
-                field.type === 'hidden') return;
+				if (field.id === 'website_url' ||
+					field.name === 'g-recaptcha-response' ||
+					field.type === 'hidden') return;
 
-            if (typeof gtag !== 'function') return;
+				if (typeof gtag !== 'function') return;
 
-            formStarted = true;
+				formStarted = true;
 
-            gtag('event', 'sales_request_form_start', {
-                form_name: 'sales_request',
-                method: 'website'
-            });
+				gtag('event', 'sales_request_form_start', {
+					form_name: 'sales_request',
+					method: 'website'
+				});
 
-            form.removeEventListener('input', trackFormStart);
-            form.removeEventListener('change', trackFormStart);
-        }
+				form.removeEventListener('input', trackFormStart);
+				form.removeEventListener('change', trackFormStart);
+			}
 
-        form.addEventListener('input', trackFormStart);
-        form.addEventListener('change', trackFormStart);
-    })();
-</script>
+			form.addEventListener('input', trackFormStart);
+			form.addEventListener('change', trackFormStart);
+		})();
+	</script>
 
-<%- include('./partials/footer') %>
+	<%- include('./partials/footer') %>

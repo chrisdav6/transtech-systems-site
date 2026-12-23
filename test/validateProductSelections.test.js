@@ -6,6 +6,7 @@ const approvedProducts = [
   "PQI 380 Plus",
   "PQI 380go",
   "SDG 200",
+  "SDG 200+",
   "SWM",
   "NWJM",
   "PTS 3000",
@@ -27,10 +28,10 @@ test("accepts every approved product individually", () => {
 });
 
 test("accepts multiple approved product selections", () => {
-  assert.equal(validateProductSelections(["PQI 380 Plus", "PQI 380go"]), true);
+  assert.equal(validateProductSelections(["PQI 380 Plus", "SDG 200+"]), true);
 });
 
-test("accepts all nine approved products", () => {
+test("accepts all approved products", () => {
   assert.equal(validateProductSelections(approvedProducts), true);
 });
 
@@ -56,7 +57,7 @@ test("rejects unexpected data types and nested arrays", () => {
   assert.equal(validateProductSelections([["PQI 380go"]]), false);
 });
 
-test("rejects more than nine selections", () => {
+test("rejects more selections than approved products", () => {
   assert.equal(
     validateProductSelections([...approvedProducts, "PQI 380go"]),
     false,

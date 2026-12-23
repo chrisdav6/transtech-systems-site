@@ -168,6 +168,7 @@ test("Sales and Repair Requests generate expected emails after successful reCAPT
     multiProductData.delete("moreInfo");
     multiProductData.append("moreInfo", "PQI 380 Plus");
     multiProductData.append("moreInfo", "PQI 380go");
+    multiProductData.append("moreInfo", "SDG 200+");
 
     const multiProductResponse = await fetch(
       `http://127.0.0.1:${port}/products/salesRequest`,
@@ -186,6 +187,7 @@ test("Sales and Repair Requests generate expected emails after successful reCAPT
     assert.equal(sentEmails.length, 2);
     assert.match(sentEmails[1].html, /PQI 380 Plus/);
     assert.match(sentEmails[1].html, /PQI 380go/);
+    assert.match(sentEmails[1].html, /SDG 200\+/);
 
     // Reject Sales Requests with missing required fields or invalid email.
     const invalidSalesCases = [

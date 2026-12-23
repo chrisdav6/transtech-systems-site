@@ -179,6 +179,7 @@ app.get("/sitemap.xml", (req, res) => {
     "/products/pqi380go",
     "/products/pqi380",
     "/products/sdg200",
+    "/products/sdg200plus",
     "/products/nwjm",
     "/products/swm",
     "/products/pts3000",
@@ -517,6 +518,18 @@ app.get("/products/sdg200", function (req, res) {
   });
 });
 
+app.get("/products/sdg200plus", function (req, res) {
+  res.render("products/sdg200plus", {
+    title:
+      "SDG 200+ Non-Nuclear Soil Density Gauge | Coming Soon | TransTech Systems",
+    metaDescription:
+      "Introducing the SDG 200+ from TransTech Systems. The next generation of non-nuclear soil density testing, featuring faster measurements, an enhanced touchscreen interface and TransTech Connect compatibility. Coming soon.",
+    ogTitle: "SDG 200+ | Coming Soon",
+    ogUrl: "https://transtechsys.com/products/sdg200plus",
+    ogImage: "https://transtechsys.com/img/og/ogDefaultImage.jpg",
+  });
+});
+
 app.get("/products/nwjm", function (req, res) {
   res.render("products/nwjm", {
     title: "NWJM - Notched Wedge Joint Maker",
@@ -627,9 +640,9 @@ app.get("/products/salesRequest", function (req, res) {
     title: "TransTech Systems Product Sales Request",
     metaTitle:
       "Are you interested in purchasing one of our products or just have questions? Contact us today!",
+    preselectSdg200Plus: req.query.product === "sdg200plus",
   });
 });
-
 //Product Warranty Registration
 app.get("/products/productRegistration", function (req, res) {
   res.render("products/productRegistration", {
